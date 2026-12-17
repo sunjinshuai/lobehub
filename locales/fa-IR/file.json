@@ -605,6 +605,7 @@
   "work.type.linearDocument": "سند خطی",
   "work.type.linearIssue": "مشکل خطی",
   "work.type.link": "پیوند",
+  "work.type.liveReport": "گزارش زنده",
   "work.type.task": "وظیفه",
   "work.updatedAt": "به‌روزرسانی شده در {{date}}"
 }

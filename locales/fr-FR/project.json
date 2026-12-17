@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Aucune base de connaissances n'est encore connectée",
   "sidebar.newConversation": "Nouveau sujet",
   "sidebar.reorderError": "Impossible d'enregistrer l'ordre des projets. Veuillez réessayer.",
+  "sidebar.showLess": "Afficher moins",
+  "sidebar.showMore": "Afficher {{count}} de plus",
   "sidebar.sort.createdAt": "Créé récemment",
   "sidebar.sort.manual": "Ordre personnalisé",
   "sidebar.sort.title": "Trier les projets",

@@ -605,6 +605,7 @@
   "work.type.linearDocument": "Document Linear",
   "work.type.linearIssue": "Problème Linear",
   "work.type.link": "Lien",
+  "work.type.liveReport": "Rapport en direct",
   "work.type.task": "Tâche",
   "work.updatedAt": "Mis à jour le {{date}}"
 }

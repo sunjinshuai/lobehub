@@ -605,6 +605,7 @@
   "work.type.linearDocument": "Linear ドキュメント",
   "work.type.linearIssue": "Linear イシュー",
   "work.type.link": "リンク",
+  "work.type.liveReport": "ライブレポート",
   "work.type.task": "タスク",
   "work.updatedAt": "{{date}} に更新"
 }

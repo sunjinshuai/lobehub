@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Chưa có cơ sở tri thức nào được kết nối",
   "sidebar.newConversation": "Chủ đề mới",
   "sidebar.reorderError": "Không thể lưu thứ tự dự án. Vui lòng thử lại.",
+  "sidebar.showLess": "Thu gọn",
+  "sidebar.showMore": "Xem thêm {{count}}",
   "sidebar.sort.createdAt": "Tạo gần đây",
   "sidebar.sort.manual": "Thứ tự tùy chỉnh",
   "sidebar.sort.title": "Sắp xếp dự án",

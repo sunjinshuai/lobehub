@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Ainda não há bases de conhecimento conectadas",
   "sidebar.newConversation": "Novo tópico",
   "sidebar.reorderError": "Não foi possível salvar a ordem do projeto. Por favor, tente novamente.",
+  "sidebar.showLess": "Mostrar menos",
+  "sidebar.showMore": "Mostrar mais {{count}}",
   "sidebar.sort.createdAt": "Recentemente criado",
   "sidebar.sort.manual": "Ordem personalizada",
   "sidebar.sort.title": "Ordenar projetos",

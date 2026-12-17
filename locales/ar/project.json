@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "لم يتم ربط أي قواعد معرفة بعد",
   "sidebar.newConversation": "موضوع جديد",
   "sidebar.reorderError": "تعذر حفظ ترتيب المشروع. يرجى المحاولة مرة أخرى.",
+  "sidebar.showLess": "عرض أقل",
+  "sidebar.showMore": "عرض {{count}} المزيد",
   "sidebar.sort.createdAt": "تم إنشاؤه مؤخرًا",
   "sidebar.sort.manual": "ترتيب مخصص",
   "sidebar.sort.title": "ترتيب المشاريع",

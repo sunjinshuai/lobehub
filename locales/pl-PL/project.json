@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Nie połączono jeszcze żadnych baz wiedzy",
   "sidebar.newConversation": "Nowy temat",
   "sidebar.reorderError": "Nie udało się zapisać kolejności projektów. Spróbuj ponownie.",
+  "sidebar.showLess": "Pokaż mniej",
+  "sidebar.showMore": "Pokaż {{count}} więcej",
   "sidebar.sort.createdAt": "Niedawno utworzone",
   "sidebar.sort.manual": "Kolejność niestandardowa",
   "sidebar.sort.title": "Sortuj projekty",

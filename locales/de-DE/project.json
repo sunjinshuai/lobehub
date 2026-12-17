@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Noch keine Wissensdatenbanken verbunden",
   "sidebar.newConversation": "Neues Thema",
   "sidebar.reorderError": "Die Projektreihenfolge konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.",
+  "sidebar.showLess": "Weniger anzeigen",
+  "sidebar.showMore": "{{count}} weitere anzeigen",
   "sidebar.sort.createdAt": "Kürzlich erstellt",
   "sidebar.sort.manual": "Benutzerdefinierte Reihenfolge",
   "sidebar.sort.title": "Projekte sortieren",

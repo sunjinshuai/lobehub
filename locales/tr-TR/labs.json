@@ -22,8 +22,6 @@
   "features.evalCapture.title": "Bir turu değerlendirme vakası olarak kaydet",
   "features.groupChat.desc": "Çoklu ajan grup sohbeti koordinasyonunu etkinleştirin.",
   "features.groupChat.title": "Grup Sohbeti (Çoklu Ajan)",
-  "features.heteroSessionImport.desc": "Konu listesi menüsüne \"Yerel Ajan Oturumlarını İçe Aktar\" seçeneği ekleyin: yerel Claude Code / Codex CLI transkriptlerini tarayın ve bunları konular olarak içe aktarın, yeniden içe aktarma sırasında artımlı senkronizasyon sağlayın.",
-  "features.heteroSessionImport.title": "Yerel Ajan Oturumu İçe Aktarma",
   "features.imessage.desc": "Ajanları, yerel LobeHub Masaüstü BlueBubbles köprüsü aracılığıyla iMessage'a bağlayın.",
   "features.imessage.title": "iMessage Kanalı",
   "features.inAppBrowser.desc": "Konuşma yan panelinde Tarayıcı sekmesini göster: arama sonuçlarını yerinde açan ve ajanların görünür bir şekilde gezinmesine olanak tanıyan gömülü bir tarayıcı.",

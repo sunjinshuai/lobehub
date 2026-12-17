@@ -605,6 +605,7 @@
   "work.type.linearDocument": "Linear 文件",
   "work.type.linearIssue": "Linear 問題",
   "work.type.link": "連結",
+  "work.type.liveReport": "即時報告",
   "work.type.task": "任務",
   "work.updatedAt": "更新於 {{date}}"
 }

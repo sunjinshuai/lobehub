@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Er zijn nog geen kennisbanken gekoppeld",
   "sidebar.newConversation": "Nieuw onderwerp",
   "sidebar.reorderError": "Kon de projectvolgorde niet opslaan. Probeer het opnieuw.",
+  "sidebar.showLess": "Minder weergeven",
+  "sidebar.showMore": "{{count}} meer weergeven",
   "sidebar.sort.createdAt": "Recent aangemaakt",
   "sidebar.sort.manual": "Aangepaste volgorde",
   "sidebar.sort.title": "Sorteer projecten",

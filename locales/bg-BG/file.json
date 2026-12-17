@@ -605,6 +605,7 @@
   "work.type.linearDocument": "Линеен документ",
   "work.type.linearIssue": "Линеен проблем",
   "work.type.link": "Връзка",
+  "work.type.liveReport": "Отчет на живо",
   "work.type.task": "Задача",
   "work.updatedAt": "Обновено {{date}}"
 }

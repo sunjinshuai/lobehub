@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "ナレッジベースがまだ接続されていません",
   "sidebar.newConversation": "新しいトピック",
   "sidebar.reorderError": "プロジェクトの順序を保存できませんでした。もう一度お試しください。",
+  "sidebar.showLess": "折りたたむ",
+  "sidebar.showMore": "さらに {{count}} 件表示",
   "sidebar.sort.createdAt": "作成日順",
   "sidebar.sort.manual": "カスタム順",
   "sidebar.sort.title": "プロジェクトを並べ替え",

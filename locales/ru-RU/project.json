@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Базы знаний пока не подключены",
   "sidebar.newConversation": "Новая тема",
   "sidebar.reorderError": "Не удалось сохранить порядок проектов. Пожалуйста, попробуйте снова.",
+  "sidebar.showLess": "Показать меньше",
+  "sidebar.showMore": "Показать еще {{count}}",
   "sidebar.sort.createdAt": "Недавно созданные",
   "sidebar.sort.manual": "Пользовательский порядок",
   "sidebar.sort.title": "Сортировать проекты",

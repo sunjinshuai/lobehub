@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "هنوز هیچ پایگاه دانشی متصل نشده است",
   "sidebar.newConversation": "موضوع جدید",
   "sidebar.reorderError": "ترتیب پروژه قابل ذخیره نیست. لطفاً دوباره تلاش کنید.",
+  "sidebar.showLess": "نمایش کمتر",
+  "sidebar.showMore": "نمایش {{count}} مورد بیشتر",
   "sidebar.sort.createdAt": "به تازگی ایجاد شده",
   "sidebar.sort.manual": "ترتیب سفارشی",
   "sidebar.sort.title": "مرتب‌سازی پروژه‌ها",

@@ -605,6 +605,7 @@
   "work.type.linearDocument": "Linear 문서",
   "work.type.linearIssue": "Linear 이슈",
   "work.type.link": "링크",
+  "work.type.liveReport": "실시간 보고서",
   "work.type.task": "작업",
   "work.updatedAt": "{{date}}에 업데이트됨"
 }

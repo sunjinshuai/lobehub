@@ -605,6 +605,7 @@
   "work.type.linearDocument": "مستند Linear",
   "work.type.linearIssue": "مشكلة Linear",
   "work.type.link": "رابط",
+  "work.type.liveReport": "تقرير مباشر",
   "work.type.task": "مهمة",
   "work.updatedAt": "تم التحديث في {{date}}"
 }

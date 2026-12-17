@@ -605,6 +605,7 @@
   "work.type.linearDocument": "Linear Belgesi",
   "work.type.linearIssue": "Linear Sorunu",
   "work.type.link": "Bağlantı",
+  "work.type.liveReport": "Canlı rapor",
   "work.type.task": "Görev",
   "work.updatedAt": "{{date}} tarihinde güncellendi"
 }

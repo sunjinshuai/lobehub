@@ -605,6 +605,7 @@
   "work.type.linearDocument": "Tài liệu Linear",
   "work.type.linearIssue": "Vấn đề Linear",
   "work.type.link": "Liên kết",
+  "work.type.liveReport": "Báo cáo trực tiếp",
   "work.type.task": "Nhiệm vụ",
   "work.updatedAt": "Cập nhật {{date}}"
 }

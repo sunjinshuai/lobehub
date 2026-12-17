@@ -643,6 +643,8 @@
   "sidebar.librariesEmpty": "Henüz bağlı bilgi tabanı yok",
   "sidebar.newConversation": "Yeni konu",
   "sidebar.reorderError": "Proje sırası kaydedilemedi. Lütfen tekrar deneyin.",
+  "sidebar.showLess": "Daha az göster",
+  "sidebar.showMore": "{{count}} tane daha göster",
   "sidebar.sort.createdAt": "Son oluşturulan",
   "sidebar.sort.manual": "Özel sıralama",
   "sidebar.sort.title": "Projeleri sırala",
