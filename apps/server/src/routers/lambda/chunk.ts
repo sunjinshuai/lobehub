@@ -106,7 +106,7 @@ export const chunkRouter = router({
           if ((!input.includeStatus && !forbidden) || file.size < 377) return null;
           const header = await service.getFileByteArray(file.url, 377);
           if (!isTransportStreamHeader(header)) return null;
-          if (forbidden) throw error;
+          if (forbidden && !input.includeStatus) throw error;
 
           if (file.chunkTaskId) {
             const task = await ctx.asyncTaskModel.findById(file.chunkTaskId);
@@ -116,9 +116,11 @@ export const chunkRouter = router({
               Date.now() - task.createdAt.getTime() <= ASYNC_TASK_TIMEOUT
             )
               return { status: 'pending' as const };
-          } else if (Date.now() - file.createdAt.getTime() < 60_000) {
+          } else if (!forbidden && Date.now() - file.createdAt.getTime() < 60_000) {
             return { status: 'pending' as const };
           }
+          // A live task can explain a missing derivative, but otherwise keep real denial visible.
+          if (forbidden) throw error;
           return { status: 'failed' as const };
         }
         throw error;
