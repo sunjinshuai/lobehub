@@ -191,6 +191,46 @@ describe('chunkRouter.getFileContents — ID branching', () => {
     await expect(caller.getVideoPreview(input)).rejects.toThrow('Source denied');
   });
 
+  it.each(['pending', 'processing'])(
+    'keeps polling a %s video after a preview HEAD 403 until it can be signed',
+    async (status) => {
+      fileModelMock.findById.mockResolvedValue({
+        chunkTaskId: 'task',
+        fileType: 'video/mp2t',
+        name: 'lesson.ts',
+        size: 4096,
+        url: 'key.ts',
+      });
+      vi.mocked(AsyncTaskModel).mockImplementation(function () {
+        return {
+          findById: vi.fn().mockResolvedValue({ createdAt: new Date(), status }),
+        } as any;
+      });
+      const header = new Uint8Array(377);
+      header[0] = header[188] = header[376] = 0x47;
+      const head = vi
+        .fn()
+        .mockRejectedValueOnce(
+          Object.assign(new Error('Preview denied'), { $metadata: { httpStatusCode: 403 } }),
+        )
+        .mockResolvedValueOnce({ contentLength: 123 });
+      const sign = vi.fn().mockResolvedValue('signed');
+      vi.mocked(FileService).mockImplementation(function () {
+        return {
+          createPreSignedUrlForPreview: sign,
+          getFileByteArray: vi.fn().mockResolvedValue(header),
+          getFileMetadata: head,
+        } as unknown as FileService;
+      });
+      const caller = chunkRouter.createCaller(mockCtx);
+      const input = { id: 'vid', includeStatus: true };
+
+      await expect(caller.getVideoPreview(input)).resolves.toEqual({ status: 'pending' });
+      expect(sign).not.toHaveBeenCalled();
+      await expect(caller.getVideoPreview(input)).resolves.toBe('signed');
+    },
+  );
+
   it('signs only the private derivative of the current file', async () => {
     fileModelMock.findById.mockResolvedValue({
       fileType: 'video/mp2t',
